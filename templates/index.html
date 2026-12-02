@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+{% block content %}
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">SMART · PERSONALIZED · LEARNER-CENTRED</span>
+    <h1>Learn smarter with <span>AI-powered training.</span></h1>
+    <p>Practise programming, algorithms, databases, operating systems and AI concepts. Check your knowledge and discover which computer science topics need more practice.</p>
+    <div class="actions"><a class="btn primary" href="{{ url_for('register') }}">Start learning <span>→</span></a><a class="btn secondary" href="#features">Explore features</a></div>
+    <div class="trust-row"><span>✓ Skill practice</span><span>✓ Instant scoring</span><span>✓ Progress history</span></div>
+  </div>
+  <div class="hero-visual">
+    <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+    <div class="brain-card"><div class="brain-icon">✦</div><span class="eyebrow">YOUR LEARNING SPACE</span><h2>Build skills, one step at a time.</h2><div class="mini-stat"><span>Personal learning path</span><b>↗</b></div><div class="mini-line"><i></i></div><div class="mini-bottom"><span>Training modules</span><strong>Explore →</strong></div></div>
+    <div class="floating-tag tag-top">✧ Adaptive practice</div><div class="floating-tag tag-bottom">▥ Progress insights</div>
+  </div>
+</section>
+<section class="section" id="features"><div class="section-heading"><span class="eyebrow">DESIGNED FOR GROWTH</span><h2>Everything you need to keep learning</h2><p>Core features available in this working project prototype.</p></div>
+  <div class="feature-grid">
+    <article class="feature-card"><div class="feature-icon purple">✦</div><h3>Personalized recommendations</h3><p>Topic suggestions use your saved assessment results to highlight areas for practice.</p></article>
+    <article class="feature-card"><div class="feature-icon blue">▤</div><h3>Smart assessments</h3><p>Answer skill questions and receive an automatically calculated score.</p></article>
+    <article class="feature-card"><div class="feature-icon peach">◷</div><h3>Progress tracking</h3><p>Review previous results and monitor your performance over time.</p></article>
+    <article class="feature-card"><div class="feature-icon mint">⌘</div><h3>Computer science training</h3><p>Practise programming, data structures, algorithms, SQL and AI concepts.</p></article>
+  </div>
+</section>
+<section class="bottom-cta"><div><span class="eyebrow">YOUR NEXT STEP STARTS HERE</span><h2>Make learning more intentional.</h2><p>Create an account to save your assessment results and view your learning dashboard.</p></div><a class="btn light" href="{{ url_for('register') }}">Create free account →</a></section>
+{% endblock %}
